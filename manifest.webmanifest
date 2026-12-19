@@ -1,0 +1,25 @@
+{
+  "name": "Qwixx Famille - Feuille de score",
+  "short_name": "Qwixx Famille",
+  "description": "Feuilles de score tactiles pour jouer en famille avec de vrais dés.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f3fa",
+  "theme_color": "#142443",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
