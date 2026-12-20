@@ -1,6 +1,6 @@
 {
-  "name": "Qwixx Famille - Feuille de score",
-  "short_name": "Qwixx Famille",
+  "name": "Qwixx Feuille de score",
+  "short_name": "Qwixx",
   "description": "Feuilles de score tactiles pour jouer en famille avec de vrais dés.",
   "start_url": "./",
   "scope": "./",
