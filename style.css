@@ -730,3 +730,19 @@ main>.sheet .paper #rows .game-row.rainbow{background-clip:border-box!important;
 /* V74 : verrouillage impossible sur une ligne vide ou une partie terminee */
 .game-row .lock:disabled{cursor:not-allowed!important;opacity:.55!important}
 .game-row .lock.closed:disabled{opacity:1!important}
+
+
+/* V77 : iPhone 13 paysage, marges de securite sans rogner le score */
+@media (orientation:landscape) and (max-height:600px) and (pointer:coarse){
+ html,body{box-sizing:border-box!important;width:100%!important;height:100dvh!important;overflow:hidden!important}
+ main{box-sizing:border-box!important;width:100%!important;height:100dvh!important;min-height:0!important;max-height:100dvh!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;
+ padding:max(5px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left))!important}
+ main>.controls{flex:0 0 auto!important;margin-bottom:6px!important}
+ main>.sheet{flex:1 1 0!important;min-height:0!important;overflow:hidden!important;display:flex!important;flex-direction:column!important}
+ main>.sheet .paper{flex:1 1 0!important;min-height:0!important;overflow:hidden!important;display:flex!important;flex-direction:column!important}
+ main>.sheet .paper #rows{flex:1 1 0!important;min-height:0!important;display:grid!important;grid-template-rows:repeat(4,minmax(0,1fr))!important;gap:0!important}
+ main>.sheet .paper #rows .game-row{height:100%!important;min-height:0!important;box-sizing:border-box!important}
+ main>.sheet .paper #rows .game-row .num,main>.sheet .paper #rows .game-row .lock{height:100%!important;min-height:0!important;max-height:none!important}
+ main>.sheet .paper .paper-bottom{flex:0 0 auto!important;margin:0!important;padding:2px 0 0!important}
+ main>.sheet .paper .scoreline{margin:0!important;padding:3px 2px!important}
+}
