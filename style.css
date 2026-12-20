@@ -746,3 +746,11 @@ main>.sheet .paper #rows .game-row.rainbow{background-clip:border-box!important;
  main>.sheet .paper .paper-bottom{flex:0 0 auto!important;margin:0!important;padding:2px 0 0!important}
  main>.sheet .paper .scoreline{margin:0!important;padding:3px 2px!important}
 }
+
+/* V80 : paysage obligatoire, aucune option de continuer en portrait. */
+#rotateHint button,#rotateHint [id*="portrait" i],#rotateHint [class*="portrait" i]{display:none!important}
+@media (pointer:coarse) and (orientation:portrait) and (max-width:720px){
+ #rotateHint{display:flex!important;position:fixed!important;inset:0!important;z-index:9999!important;visibility:visible!important}
+ #rotateHint.dismissed{display:flex!important}
+ #rotateHint button{display:none!important}
+}
